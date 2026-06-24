@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <title> web calculator </title>
+
+        <style>
+            
+
+            body {
+                background-color: #0a1118;
+                
+            }
+            
+            .cal{
+                width: 100px;
+                height: 100px;
+                border-radius: 70px;
+                border: none;
+                font-size: 30px;
+                font-family:'Courier New', Courier, monospace;
+                font-weight: bold;
+                background-color: rgb(9, 62, 43);
+                color: white;
+                position: relative;
+                overflow: hidden;
+                z-index: 2;
+
+            
+            }
+
+            .cal:hover { 
+                width: 110px;
+                height: 110px;
+                border-radius: 90px;
+                background-color: rgb(252, 252, 252);
+                color: rgb(0, 0, 0);
+                border:black;
+                
+            }
+           
+
+            
+            
+
+            .cal-m {
+                width: 100px;
+                height: 100px;
+                border-radius: 70px;
+                border: none;
+                font-size: 30px;
+                font-family:'Courier New', Courier, monospace;
+                font-weight: bold;
+                background-color: rgb(179, 109, 25);
+                color: white;
+            }
+
+            .cal-m:hover {
+                width: 110px;
+                height: 110px;
+                border-radius: 90px;
+                background-color: rgb(252, 252, 252);
+                color: rgb(0, 0, 0);
+                border:black;
+            }
+
+            .cal-e{
+                width: 100px;
+                height: 100px;
+                border-radius: 70px;
+                border: none;
+                font-size: 30px;
+                font-family:'Courier New', Courier, monospace;
+                font-weight: bold;
+                background-color: rgb(84, 5, 5);
+                color: white;
+            }
+
+            .cal-e:hover { 
+                width: 110px;
+                height: 110px;
+                border-radius: 90px;
+                background-color: rgb(252, 252, 252);
+                color: rgb(0, 0, 0);
+                border:black;
+            }
+
+            .buttons{
+                width: 470px;
+                height: 540px;
+                display: grid;
+                grid-template-columns: repeat(4,1fr) ;
+                grid-template-rows:repeat(4,1fr) ;
+                font-size: 50px;  
+                
+            }
+            .all-buttons {
+                display: flex;
+                justify-content: center;
+                margin-top: 200px;
+
+            }
+
+            .box{
+                height: 55px;
+                width: 450px;
+                padding: 20px;
+                border-radius: 30px;
+                border-color: rgb(255, 255, 255);
+               
+                background-color: rgba(64, 8, 113, 0.267);
+                color: white;
+                font-size: 45px;
+                margin-top: 130px;
+                
+                font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+                
+
+            }
+
+            .back-box {
+                display: flex;
+                justify-content: center;
+                 
+            }
+
+            .name {
+                color: white;
+                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            }
+
+            
+                
+        </style>
+
+    </head>
+   
+   
+   
+   
+   
+    <body>
+
+        <div class="back-box">
+
+        
+
+        <div id ="result" class="box">
+           
+        </div>
+
+        </div>
+
+        <div class="all-buttons">
+
+    <div class="buttons">
+        <button onclick = " 
+        let display = document.getElementById ('result');
+        display.innerHTML = display.innerHTML.slice(0, -1);
+         ;"class="cal"> back</button>
+        <button onclick = "document.getElementById ('result').innerHTML = '' ;"class="cal">AC</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '%' ;" class="cal">%</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '/' ;"class="cal-m">/</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '7' ;"class="cal">7</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '8' ;"class="cal">8</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '9' ;"class="cal">9</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '*' ;"class="cal-m">*</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '4' ;"class="cal">4</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '5' ;"class="cal">5</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '6' ;"class="cal">6</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '-' ;"class="cal-m">-</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '1' ;"  class = "cal">1</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '2' ;"class="cal">2</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '3' ;"class="cal">3</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '+' ;"class="cal-m">+</button>
+        <button class="cal"></button>
+        <button onclick = "document.getElementById ('result').innerHTML += '0' ;"class="cal">0</button>
+        <button onclick = "document.getElementById ('result').innerHTML += '.' ;"class="cal">.</button>
+        <button onclick = " answer = eval(document.getElementById('result').innerHTML);
+        
+        document.getElementById('result').innerHTML =  answer
+        
+        " class="cal-e">=</button>
+         
+
+
+    </div>
+
+
+
+
+</div>
+
+   
+   
+    <div class="name"> shayan.s</div>
+    
+    
+    </body>
+
+
+    <script>
+        
+    </script>
+</html>
